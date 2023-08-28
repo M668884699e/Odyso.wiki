@@ -19,15 +19,3 @@ Odyso is a one-of-a-kind travel app designed to make travel planning seamless, i
 2. **Navigate to the Directory** - `cd Odyso`
 3. **Install Dependencies** - (Using npm or yarn, whichever is relevant for your project)
 4. **Run the Application** - (Any command specific to running your application)
-
-## 🤝 Contributing
-
-We welcome contributions! Please see our [contribution guide](LINK_TO_CONTRIBUTION_GUIDE) for more details.
-
-## 📬 Feedback
-
-If you have suggestions, questions, or feedback, feel free to reach out to us! We'd love to hear from you and make Odyso even better.
-
----
-
-© 2023 Odyso. All rights reserved.
