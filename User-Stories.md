@@ -1,4 +1,4 @@
-# Odyso User Stories (Core Features)
+# Core Features
 
 ## 1. User-Generated Itinerary Sharing and Discovery
 * CREATE
@@ -120,3 +120,158 @@
     * Acceptance Criteria: I should be able to…
         * Delete my discussions, questions, or reviews.
         * Confirm the deletion action.
+
+## 6. Gamification and Challenges
+* CREATE
+    * As an adventure-seeking traveler, I want to earn badges for my trip milestones.
+    * Acceptance Criteria: I should be able to…
+        * Complete trip milestones and claim badges.
+        * Earn points based on activities or milestones achieved during my travels.
+
+* READ
+    * As a traveler, I want to view the badges and points I've earned.
+    * Acceptance Criteria: I should be able to…
+        * Browse through the list of badges I've earned.
+        * View my total accumulated points.
+
+* UPDATE
+    * (Might not be applicable as the nature of badges and points is generally more static.)
+
+* DELETE
+    * (Might not be applicable as typically users don't delete earned badges or points.)
+
+## 7. Group Travel Mode
+* CREATE
+    * As a group traveler, I want to plan a trip collaboratively with my friends.
+    * Acceptance Criteria: I should be able to…
+        * Create a new group travel plan.
+        * Add shared expenses and divide costs among group members.
+
+* READ
+    * As a group member, I want to view our shared itinerary and expenses.
+    * Acceptance Criteria: I should be able to…
+        * Access the group's travel plan.
+        * View all shared expenses and individual contributions.
+
+* UPDATE
+    * As a group member, I want to adjust our plans and shared expenses.
+    * Acceptance Criteria: I should be able to…
+        * Modify the group's travel plan.
+        * Update or adjust shared expenses.
+
+* DELETE
+    * As a group member, I want to delete outdated plans or expenses.
+    * Acceptance Criteria: I should be able to…
+        * Delete a specific group travel plan.
+        * Remove a particular shared expense.
+
+## 8. Personalized Daily Recommendations
+* CREATE
+    * As a traveler, I want daily activity suggestions tailored to my preferences.
+    * Acceptance Criteria: I should be able to…
+        * Set my preferences and get daily curated recommendations.
+        * Provide feedback on specific recommendations to refine future suggestions.
+
+* READ
+    * As a traveler, I'm interested in what activities are recommended for me today.
+    * Acceptance Criteria: I should be able to…
+        * View today's personalized activity suggestions.
+        * Check feedback history on previous recommendations.
+
+* UPDATE
+    * (Might not be as relevant for daily recommendations, as they are ephemeral by nature.)
+
+* DELETE
+    * (Might not be applicable for this feature as users might not delete recommendations, but they can choose to ignore.)
+
+## 9. Travel Journal Integration
+* CREATE
+    * As a reflective traveler, I want to document my experiences.
+    * Acceptance Criteria: I should be able to…
+        * Create new journal entries with text, images, videos, etc.
+        * Add multimedia support to make my journal more vivid.
+
+* READ
+    * As a traveler, I want to reminisce by viewing my past journal entries.
+    * Acceptance Criteria: I should be able to…
+        * Browse all my journal entries.
+        * View specific details, including multimedia, of each entry.
+
+* UPDATE
+    * As a traveler, I want to edit my journal entries when needed.
+    * Acceptance Criteria: I should be able to…
+        * Modify the content of a journal entry.
+        * Add or remove multimedia elements from an entry.
+
+* DELETE
+    * As a traveler, I want to remove certain journal entries.
+    * Acceptance Criteria: I should be able to…
+        * Delete specific journal entries.
+        * Confirm the deletion action.
+
+## 10. Augmented Reality (AR) Integration
+* CREATE
+    * As a traveler, I want to share my experiences at AR landmarks.
+    * Acceptance Criteria: I should be able to…
+        * Submit reviews for specific AR landmarks I've visited.
+        * Upload photos or videos taken at the AR landmark.
+
+* READ
+    * As a tech-savvy traveler, I want to discover AR landmarks and view details.
+    * Acceptance Criteria: I should be able to…
+        * Browse available AR landmarks with their historical facts.
+        * Access specific details and photo spot suggestions for a landmark.
+        * View user reviews for each landmark.
+
+* UPDATE
+    * As a traveler who has reviewed AR landmarks, I wish to modify my reviews.
+    * Acceptance Criteria: I should be able to…
+        * Edit my reviews for specific AR landmarks.
+        * Update any photos or videos I've attached.
+
+* DELETE
+    * As a traveler, if I regret a review I made, I want to remove it.
+    * Acceptance Criteria: I should be able to…
+        * Delete my reviews for specific AR landmarks.
+        * Confirm the deletion action.
+
+## 11. Local Event Calendar Integration
+* CREATE
+    * As a culturally-inclined traveler, I want to stay informed about local events.
+    * Acceptance Criteria: I should be able to…
+        * Opt-in to get notifications for specific event types or dates.
+        * Save or bookmark events I'm interested in.
+
+* READ
+    * As a traveler, I want to discover what local events coincide with my visit.
+    * Acceptance Criteria: I should be able to…
+        * Browse the list of local events based on my current or planned location.
+        * View specific details about each local event.
+
+* UPDATE
+    * (Might not be directly applicable, as travelers typically don't modify local events. They can, however, adjust their notification settings.)
+
+* DELETE
+    * As a traveler, if I change my plans, I want to opt-out of certain event notifications.
+    * Acceptance Criteria: I should be able to…
+        * Remove or opt-out of specific event notifications.
+        * Confirm my decision to opt-out.
+
+## 12. Interactive Learning Modules
+* CREATE
+    * As a knowledge-hungry traveler, I want to test my learning from museums or sites.
+    * Acceptance Criteria: I should be able to…
+        * Take quizzes related to the learning modules.
+        * Submit my answers to get immediate feedback.
+
+* READ
+    * As a curious traveler, I want to learn more about the places I visit.
+    * Acceptance Criteria: I should be able to…
+        * Access and browse through available learning modules.
+        * View details of specific modules and related quizzes.
+
+* UPDATE
+    * (Might not be directly applicable, as travelers typically don't modify official learning content. They can, however, provide feedback.)
+
+* DELETE
+    * (Might not be directly applicable as deleting learning content or quiz results may not be a typical user action. However, feedback on content could be considered.)
