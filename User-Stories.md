@@ -121,6 +121,8 @@
         * Delete my discussions, questions, or reviews.
         * Confirm the deletion action.
 
+# Secondary Features
+
 ## 6. Gamification and Challenges
 * CREATE
     * As an adventure-seeking traveler, I want to earn badges for my trip milestones.
@@ -208,6 +210,8 @@
     * Acceptance Criteria: I should be able to…
         * Delete specific journal entries.
         * Confirm the deletion action.
+
+# Tertiary Features
 
 ## 10. Augmented Reality (AR) Integration
 * CREATE
